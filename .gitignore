@@ -1,0 +1,8 @@
+.terraform/
+.terraform.lock.hcl
+terraform-provider-nucleussec
+*.tfstate
+*.tfstate.*
+*.zip
+__pycache__/
+*.pyc
